@@ -9,7 +9,7 @@ button:disabled { color: #767676; border-color: #767676; }
 header { position: sticky; top: 0; background: #fff; padding: calc(18px + env(safe-area-inset-top)) 0 14px; border-bottom: 1px solid #000; }
 .titre { display: flex; justify-content: space-between; align-items: baseline; }
 h1 { font-size: 24px; line-height: 1.1; }
-.boutons { display: grid; grid-template-columns: 1fr 2fr; gap: 6px; margin-top: 14px; }
+#ajouter { width: 100%; margin-top: 14px; }
 .texte { flex: 1; min-width: 0; }
 .texte > * { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 b { font-weight: 400; }

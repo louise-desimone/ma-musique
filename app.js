@@ -39,7 +39,6 @@ const ordre = new Intl.Collator('fr', { numeric: true, sensitivity: 'base' }).co
 function afficher() {
   const n = titres.size;
   $('nombre').textContent = n ? `${n} titre${n > 1 ? 's' : ''}` : '';
-  $('aleatoire').disabled = !n;
   if (!n) {
     const p = document.createElement('p');
     p.className = 'vide';
@@ -63,6 +62,7 @@ function afficher() {
     ligne.append(jouer, suppr);
     return ligne;
   }));
+  if (!file.length) demarrer(null, false); // un titre au hasard, prêt à lire
   marquer();
 }
 function marquer() {
@@ -78,11 +78,11 @@ function melanger(ids) {
   }
   return ids;
 }
-function demarrer(id) {
+function demarrer(id, jouer = true) {
   file = melanger([...titres.keys()].filter(x => x !== id));
   if (id) file.unshift(id);
   pos = 0;
-  charger();
+  charger(jouer);
 }
 function suivant() {
   if (!file.length) return;
@@ -137,8 +137,6 @@ audio.ontimeupdate = () => {
   $('avance').style.transform = `scaleX(${audio.currentTime / d})`;
   media?.setPositionState?.({ duration: d, position: Math.min(audio.currentTime, d), playbackRate: 1 });
 };
-$('aleatoire').onclick = () => demarrer();
-$('suivant').onclick = suivant;
 $('pause').onclick = () => audio.paused ? audio.play().catch(() => {}) : audio.pause();
 
 // Écran verrouillé et casque
