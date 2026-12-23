@@ -111,7 +111,7 @@ async function charger(jouer = true) {
   audio.src = url = URL.createObjectURL(blob);
   if (media) media.metadata = new MediaMetadata({
     title: t.title, artist: t.artist, album: t.album,
-    artwork: [{ src: new URL('photo-512.png', location).href, sizes: '512x512', type: 'image/png' }]
+    artwork: [{ src: new URL('photo-432.png', location).href, sizes: '432x432', type: 'image/png' }]
   });
   if (jouer) audio.play().catch(e => { if (e.name !== 'AbortError') dire('Lecture impossible : ' + t.title); });
 }

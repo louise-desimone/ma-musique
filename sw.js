@@ -1,6 +1,6 @@
 // Garde l'appli elle-même hors ligne. Les morceaux sont dans IndexedDB, pas ici.
 const CACHE = 'ma-musique-app';
-const FILES = ['./', 'index.html', 'style.css', 'app.js', 'tags.js', 'manifest.webmanifest', 'photo-192.png', 'photo-512.png'];
+const FILES = ['./', 'index.html', 'style.css', 'app.js', 'tags.js', 'manifest.webmanifest', 'photo-192.png', 'photo-432.png', 'demarrage-1024.png'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));
