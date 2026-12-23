@@ -1,0 +1,29 @@
+:root { color-scheme: light; --police: Aptos, sans-serif; }
+* { box-sizing: border-box; margin: 0; }
+[hidden] { display: none !important; }
+body { font: 16px/1.3 var(--police); color: #000; background: #fff; max-width: 600px; margin: 0 auto; padding: 0 18px calc(150px + env(safe-area-inset-bottom)); -webkit-tap-highlight-color: transparent; }
+button { font: inherit; color: #000; background: #fff; border: 1px solid #000; border-radius: 0; min-height: 48px; padding: 0 14px; cursor: pointer; }
+button:active { background: #000; color: #fff; }
+button:disabled { color: #767676; border-color: #767676; }
+:focus-visible { outline: 2px solid #000; outline-offset: 2px; }
+header { position: sticky; top: 0; background: #fff; padding: calc(18px + env(safe-area-inset-top)) 0 14px; border-bottom: 1px solid #000; }
+.titre { display: flex; justify-content: space-between; align-items: baseline; }
+h1 { font-size: 24px; line-height: 1.1; }
+.boutons { display: grid; grid-template-columns: 1fr 2fr; gap: 6px; margin-top: 14px; }
+.texte { flex: 1; min-width: 0; }
+.texte > * { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+b { font-weight: 400; }
+small { font-size: 14px; }
+.ligne { display: flex; align-items: center; border-bottom: 1px solid #000; content-visibility: auto; contain-intrinsic-height: 61px; }
+.ligne button { border: 0; background: none; color: inherit; min-height: 60px; }
+.ligne .texte { padding: 0; text-align: left; }
+.ligne .suppr { width: 52px; padding: 0; font-size: 22px; flex: none; }
+.ligne.choisi { background: #000; color: #fff; }
+.ligne.choisi .texte { padding-left: 10px; }
+.vide { padding: 24px 0; }
+footer { position: fixed; bottom: 0; left: 0; right: 0; max-width: 600px; margin: auto; background: #fff; }
+#message { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 52px; padding: 4px 18px; background: #000; color: #fff; }
+#message button { min-height: 40px; background: #000; color: #fff; border-color: #fff; }
+#lecteur { position: relative; display: flex; align-items: center; gap: 6px; padding: 12px 18px calc(12px + env(safe-area-inset-bottom)); border-top: 1px solid #000; }
+#pause { min-width: 82px; }
+#avance { position: absolute; top: 0; left: 0; width: 100%; height: 3px; background: #000; transform: scaleX(0); transform-origin: left; }

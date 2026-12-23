@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ma musique</title>
+<meta name="theme-color" content="#ffffff">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="titre"><h1>Ma musique</h1><span id="nombre"></span></div>
+  <div class="boutons">
+    <button id="ajouter">Ajouter</button>
+    <button id="aleatoire">Lecture aléatoire</button>
+  </div>
+</header>
+
+<main id="liste"></main>
+<input id="fichiers" type="file" multiple hidden accept="audio/*,.mp3,.m4a,.aac,.flac,.ogg,.opus,.wav">
+
+<footer>
+  <div id="message" role="status" hidden><span></span><button id="annuler" hidden>Annuler</button></div>
+  <div id="lecteur" hidden>
+    <i id="avance"></i>
+    <div class="texte"><b id="titre"></b><small id="artiste"></small></div>
+    <button id="pause">Pause</button>
+    <button id="suivant">Suivant</button>
+  </div>
+</footer>
+
+<audio id="audio"></audio>
+<script type="module" src="app.js"></script>
+</body>
+</html>
